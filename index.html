@@ -1,0 +1,2023 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: https://ogp.me/ns#">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ── PRIMARY SEO ─────────────────────────────────────────────────── -->
+<title>Downloaderino — Modern Movie & TV Series Download Manager | Built by Anointed Agunloye</title>
+<meta name="description" content="Downloaderino is a React 19 + TypeScript movie and TV series download manager built by Anointed Agunloye. Search titles, view IMDb details, download in 480p/720p/1080p, track progress, and download full seasons as ZIP — all in one clean app.">
+<meta name="keywords" content="downloaderino, what is downloaderino, downloaderino app, movie downloader react app, Anointed Agunloye, react movie downloader, tv series download manager, typescript download app, react 19 project">
+<meta name="author" content="Anointed Agunloye">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://anointedthedeveloper.github.io/downloaderino/">
+
+<!-- ── OPEN GRAPH (Facebook, LinkedIn, Discord, WhatsApp) ───────────── -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Downloaderino">
+<meta property="og:title" content="Downloaderino — Modern Movie & TV Download Manager by Anointed Agunloye">
+<meta property="og:description" content="A React 19 + TypeScript movie and TV series download manager. Multi-resolution downloads, full season ZIPs, real-time progress tracking, and a personal library. Built by Anointed Agunloye.">
+<meta property="og:url" content="https://anointedthedeveloper.github.io/downloaderino/">
+<meta property="og:image" content="Home.png">
+<meta property="og:image:alt" content="Downloaderino — Movie & TV Series Download Manager by Anointed Agunloye">
+<meta property="og:image:type" content="image/png">
+<meta property="og:locale" content="en_US">
+
+<!-- ── TWITTER / X CARD ────────────────────────────────────────────── -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Downloaderino — Movie & TV Download Manager by Anointed Agunloye">
+<meta name="twitter:description" content="React 19 + TypeScript download manager. Search movies & TV series, pick resolution, download full seasons as ZIP. Built by Anointed Agunloye.">
+<meta name="twitter:image" content="Home.png">
+<meta name="twitter:image:alt" content="Downloaderino app — Home screen by Anointed Agunloye">
+<meta name="twitter:creator" content="@anointeddev">
+<meta name="twitter:site" content="@anointeddev">
+
+<!-- ── JSON-LD STRUCTURED DATA ─────────────────────────────────────── -->
+
+<!-- Schema 1: SoftwareApplication — triggers rich results for apps -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Downloaderino",
+  "alternateName": "Downloaderino App",
+  "description": "Downloaderino is a modern movie and TV series download manager built with React 19 and TypeScript. It allows users to search for titles, view detailed information including IMDb ratings and trailers, and download episodes or full seasons in multiple resolutions with real-time progress tracking.",
+  "url": "https://anointedthedeveloper.github.io/downloaderino/",
+  "applicationCategory": "MultimediaApplication",
+  "applicationSubCategory": "Download Manager",
+  "operatingSystem": "Web Browser",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "featureList": [
+    "Search movies and TV series",
+    "Multi-resolution downloads (480p, 720p, 1080p)",
+    "Full season ZIP downloads",
+    "Real-time in-app download progress tracking",
+    "In-app trailer viewing",
+    "Favourites and personal library system",
+    "IMDb ratings and metadata display"
+  ],
+  "screenshot": [
+    {
+      "@type": "ImageObject",
+      "url": "Home.png",
+      "name": "Downloaderino Home Screen",
+      "description": "Downloaderino home screen showing the movie search interface built by Anointed Agunloye"
+    },
+    {
+      "@type": "ImageObject",
+      "url": "Homedm.png",
+      "name": "Downloaderino Dark Mode Home",
+      "description": "Downloaderino dark mode home screen — React 19 movie download manager"
+    },
+    {
+      "@type": "ImageObject",
+      "url": "got.png",
+      "name": "Downloaderino TV Series Download — Game of Thrones",
+      "description": "Downloaderino download centre showing TV series episode and season download options"
+    },
+    {
+      "@type": "ImageObject",
+      "url": "ts.png",
+      "name": "Downloaderino TypeScript Project Screenshot",
+      "description": "Downloaderino app screenshot — built with React 19 and TypeScript by Anointed Agunloye"
+    }
+  ],
+  "softwareVersion": "1.0",
+  "author": {
+    "@type": "Person",
+    "name": "Anointed Agunloye",
+    "url": "https://github.com/anointedthedeveloper",
+    "jobTitle": "Web Developer",
+    "sameAs": ["https://github.com/anointedthedeveloper"]
+  },
+  "creator": {
+    "@type": "Person",
+    "name": "Anointed Agunloye",
+    "url": "https://github.com/anointedthedeveloper"
+  },
+  "programmingLanguage": ["TypeScript", "JavaScript"],
+  "runtimePlatform": "React 19",
+  "codeRepository": "https://github.com/anointedthedeveloper/downloaderino",
+  "license": "https://github.com/anointedthedeveloper/downloaderino/blob/main/LICENSE",
+  "keywords": "downloaderino, movie downloader, react app, typescript, tv series download"
+}
+</script>
+
+<!-- Schema 2: WebSite — enables sitelinks search box -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Downloaderino",
+  "url": "https://anointedthedeveloper.github.io/downloaderino/",
+  "description": "Official website for Downloaderino — a React 19 + TypeScript movie and TV series download manager by Anointed Agunloye.",
+  "author": {
+    "@type": "Person",
+    "name": "Anointed Agunloye",
+    "url": "https://github.com/anointedthedeveloper"
+  }
+}
+</script>
+
+<!-- Schema 3: Person — ties Anointed Agunloye to this project in Google's Knowledge Graph -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Anointed Agunloye",
+  "jobTitle": "Web Developer",
+  "url": "https://github.com/anointedthedeveloper",
+  "sameAs": ["https://github.com/anointedthedeveloper"],
+  "knowsAbout": ["React", "TypeScript", "JavaScript", "Web Development", "Frontend Engineering"],
+  "description": "Anointed Agunloye is a web developer who built Downloaderino, a React 19 + TypeScript movie and TV series download manager.",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://anointedthedeveloper.github.io/downloaderino/"
+  }
+}
+</script>
+
+<!-- Schema 4: FAQPage — powers People Also Ask rich results in Google -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Downloaderino?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Downloaderino is a React 19 and TypeScript-based movie and TV series download manager built by Anointed Agunloye. It lets users search for titles, view detailed information including IMDb ratings and trailers, and download content in multiple resolutions (480p, 720p, 1080p) with real-time progress tracking and full season ZIP downloads."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who created Downloaderino?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Downloaderino was created by Anointed Agunloye, a web developer. You can find Anointed's work on GitHub at https://github.com/anointedthedeveloper."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Downloaderino free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Downloaderino is an open-source project by Anointed Agunloye. You can clone it, run it locally, and use it at no cost."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I download full seasons with Downloaderino?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Downloaderino includes a full season ZIP download feature that lets you download an entire TV season packaged as a single ZIP file."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does Downloaderino work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Downloaderino communicates with a dedicated backend API to fetch movie and TV series metadata and download links. The React frontend handles routing via React Router v7 and uses Axios to manage download requests with real-time progress feedback."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Downloaderino safe?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Downloaderino is an open-source project by Anointed Agunloye with publicly available source code for review. Users should ensure they comply with copyright laws and terms of service applicable in their region."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What resolutions does Downloaderino support?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Downloaderino's Download Centre supports multiple resolutions including 480p, 720p, and 1080p, depending on availability for each title via the API."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What tech stack does Downloaderino use?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Downloaderino is built with React 19, TypeScript, Vite, Tailwind CSS v4, Framer Motion, Axios, Lucide React, and React Router v7."
+      }
+    }
+  ]
+}
+</script>
+
+<!-- Schema 5: BreadcrumbList — improves URL display in search results -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Downloaderino",
+      "item": "https://anointedthedeveloper.github.io/downloaderino/"
+    }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --bg:        #08090C;
+    --surface:   #0E1118;
+    --card:      #13161F;
+    --border:    #1E2233;
+    --accent:    #E8C547;
+    --accent2:   #FF6B35;
+    --text:      #E8EAF0;
+    --muted:     #666E8A;
+    --code-bg:   #0A0C12;
+    --radius:    12px;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* ── NOISE OVERLAY ───────────────────────────── */
+  body::before {
+    content: '';
+    position: fixed; inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 9999;
+    opacity: .5;
+  }
+
+  /* ── NAV ─────────────────────────────────────── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0;
+    z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 20px 48px;
+    background: rgba(8,9,12,0.85);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px;
+    letter-spacing: 2px;
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  .nav-logo span { color: var(--text); }
+
+  .nav-links { display: flex; gap: 36px; list-style: none; }
+
+  .nav-links a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+    transition: color .2s;
+  }
+
+  .nav-links a:hover { color: var(--text); }
+
+  .nav-cta {
+    background: var(--accent);
+    color: #08090C;
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: background .2s, transform .15s;
+  }
+
+  .nav-cta:hover { background: #f0d060; transform: translateY(-1px); }
+
+  /* ── HERO ─────────────────────────────────────── */
+  .hero {
+    min-height: 100vh;
+    display: flex; flex-direction: column; align-items: flex-start; justify-content: center;
+    padding: 140px 48px 80px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(232,197,71,.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(232,197,71,.04) 1px, transparent 1px);
+    background-size: 60px 60px;
+    mask-image: radial-gradient(ellipse 80% 60% at 50% 50%, black 30%, transparent 100%);
+  }
+
+  .hero-glow {
+    position: absolute;
+    width: 700px; height: 700px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(232,197,71,.10) 0%, transparent 70%);
+    top: -100px; right: -100px;
+    pointer-events: none;
+  }
+
+  .hero-glow2 {
+    position: absolute;
+    width: 400px; height: 400px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255,107,53,.08) 0%, transparent 70%);
+    bottom: 80px; left: -80px;
+    pointer-events: none;
+  }
+
+  .hero-eyebrow {
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    color: var(--accent);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    opacity: 0;
+    animation: fadeUp .6s ease .1s forwards;
+  }
+
+  .hero-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(72px, 10vw, 148px);
+    line-height: .92;
+    letter-spacing: 2px;
+    color: var(--text);
+    margin-bottom: 12px;
+    opacity: 0;
+    animation: fadeUp .7s ease .2s forwards;
+  }
+
+  .hero-title .highlight {
+    color: var(--accent);
+    display: block;
+  }
+
+  .hero-subtitle {
+    font-size: 18px;
+    color: var(--muted);
+    max-width: 520px;
+    margin-bottom: 40px;
+    font-weight: 300;
+    line-height: 1.65;
+    opacity: 0;
+    animation: fadeUp .7s ease .35s forwards;
+  }
+
+  .hero-subtitle strong { color: var(--text); font-weight: 500; }
+
+  .hero-buttons {
+    display: flex; gap: 16px; flex-wrap: wrap;
+    opacity: 0;
+    animation: fadeUp .7s ease .45s forwards;
+  }
+
+  .btn-primary {
+    background: var(--accent);
+    color: #08090C;
+    padding: 14px 32px;
+    border-radius: var(--radius);
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: .5px;
+    text-decoration: none;
+    display: inline-flex; align-items: center; gap: 8px;
+    transition: background .2s, transform .15s, box-shadow .2s;
+    box-shadow: 0 0 0 rgba(232,197,71,0);
+  }
+
+  .btn-primary:hover {
+    background: #f0d060;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(232,197,71,.25);
+  }
+
+  .btn-secondary {
+    background: transparent;
+    color: var(--text);
+    padding: 14px 32px;
+    border-radius: var(--radius);
+    font-weight: 500;
+    font-size: 14px;
+    text-decoration: none;
+    border: 1px solid var(--border);
+    display: inline-flex; align-items: center; gap: 8px;
+    transition: border-color .2s, background .2s;
+  }
+
+  .btn-secondary:hover { border-color: var(--muted); background: rgba(255,255,255,.03); }
+
+  .hero-badges {
+    display: flex; gap: 24px; margin-top: 60px; flex-wrap: wrap;
+    opacity: 0;
+    animation: fadeUp .7s ease .55s forwards;
+  }
+
+  .badge {
+    display: flex; align-items: center; gap: 8px;
+    font-size: 12px;
+    color: var(--muted);
+    font-family: 'DM Mono', monospace;
+  }
+
+  .badge-dot {
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--accent);
+    flex-shrink: 0;
+  }
+
+  /* ── MARQUEE ─────────────────────────────────── */
+  .marquee-section {
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    padding: 18px 0;
+    overflow: hidden;
+    position: relative;
+    background: var(--surface);
+  }
+
+  .marquee-track {
+    display: flex;
+    gap: 0;
+    animation: marquee 28s linear infinite;
+    white-space: nowrap;
+    width: max-content;
+  }
+
+  .marquee-item {
+    display: inline-flex; align-items: center; gap: 12px;
+    padding: 0 32px;
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    color: var(--muted);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  .marquee-item span { color: var(--accent); font-size: 16px; }
+
+  @keyframes marquee { from { transform: translateX(0) } to { transform: translateX(-50%) } }
+
+  /* ── SECTIONS ────────────────────────────────── */
+  section { padding: 100px 48px; }
+
+  .section-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: var(--accent);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+    display: block;
+  }
+
+  .section-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(40px, 5vw, 64px);
+    line-height: 1;
+    letter-spacing: 1px;
+    color: var(--text);
+    margin-bottom: 20px;
+  }
+
+  .section-desc {
+    color: var(--muted);
+    max-width: 560px;
+    font-size: 16px;
+    line-height: 1.7;
+    font-weight: 300;
+  }
+
+  /* ── SCREENSHOTS ─────────────────────────────── */
+  #screenshots {
+    background: var(--bg);
+    padding-bottom: 0;
+  }
+
+  .screenshots-grid {
+    margin-top: 48px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3px;
+  }
+
+  .ss-main {
+    width: 100%;
+  }
+
+  .ss-secondary {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 3px;
+  }
+
+  .ss-full-width {
+    grid-column: 1 / -1;
+  }
+
+  .ss-frame {
+    position: relative;
+    overflow: hidden;
+    background: var(--card);
+    cursor: zoom-in;
+  }
+
+  .ss-frame::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border: 1px solid var(--border);
+    pointer-events: none;
+    z-index: 2;
+    transition: border-color .25s;
+  }
+
+  .ss-frame:hover::after {
+    border-color: var(--accent);
+  }
+
+  .ss-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .5s ease, filter .3s ease;
+    filter: brightness(.92) saturate(.95);
+  }
+
+  .ss-main .ss-img {
+    max-height: 520px;
+    object-position: top;
+  }
+
+  .ss-small .ss-img {
+    height: 240px;
+    object-position: top;
+  }
+
+  .ss-frame:hover .ss-img {
+    transform: scale(1.02);
+    filter: brightness(1) saturate(1.05);
+  }
+
+  .ss-overlay {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    padding: 20px 20px 16px;
+    background: linear-gradient(to top, rgba(8,9,12,.85) 0%, transparent 100%);
+    z-index: 3;
+    opacity: 0;
+    transform: translateY(6px);
+    transition: opacity .25s, transform .25s;
+  }
+
+  .ss-frame:hover .ss-overlay {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .ss-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: var(--accent);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  /* Lightbox */
+  .lightbox {
+    display: none;
+    position: fixed; inset: 0;
+    z-index: 1000;
+    background: rgba(8,9,12,.96);
+    align-items: center; justify-content: center;
+    cursor: zoom-out;
+    backdrop-filter: blur(8px);
+  }
+
+  .lightbox.active { display: flex; }
+
+  .lightbox img {
+    max-width: 92vw;
+    max-height: 88vh;
+    object-fit: contain;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: 0 40px 100px rgba(0,0,0,.7);
+  }
+
+  .lightbox-close {
+    position: absolute;
+    top: 24px; right: 28px;
+    background: none; border: none;
+    color: var(--muted); font-size: 28px;
+    cursor: pointer; line-height: 1;
+    transition: color .2s;
+  }
+
+  .lightbox-close:hover { color: var(--text); }
+
+  .lightbox-caption {
+    position: absolute;
+    bottom: 32px; left: 50%; transform: translateX(-50%);
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    color: var(--muted);
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  @media (max-width: 900px) {
+    .ss-secondary { grid-template-columns: 1fr 1fr; }
+    .ss-full-width { grid-column: 1 / -1; }
+  }
+
+  @media (max-width: 600px) {
+    .ss-secondary { grid-template-columns: 1fr; }
+  }
+
+  /* ── WHAT IS ─────────────────────────────────── */
+  #what {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+    background: var(--surface);
+  }
+
+  .what-visual {
+    position: relative;
+  }
+
+  .terminal {
+    background: var(--code-bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: 0 40px 80px rgba(0,0,0,.5);
+  }
+
+  .terminal-bar {
+    background: #1A1D26;
+    padding: 12px 16px;
+    display: flex; align-items: center; gap: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .t-dot { width: 12px; height: 12px; border-radius: 50%; }
+  .t-red { background: #FF5F57; }
+  .t-yellow { background: #FEBC2E; }
+  .t-green { background: #28C840; }
+
+  .terminal-title {
+    margin-left: auto; margin-right: auto;
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .terminal-body {
+    padding: 24px;
+    font-family: 'DM Mono', monospace;
+    font-size: 13px;
+    line-height: 2;
+  }
+
+  .t-prompt { color: var(--accent); }
+  .t-cmd { color: var(--text); }
+  .t-output { color: #4EC9B0; }
+  .t-comment { color: var(--muted); }
+  .t-url { color: #569CD6; }
+  .t-success { color: #4EC9B0; }
+
+  .cursor {
+    display: inline-block;
+    width: 8px; height: 14px;
+    background: var(--accent);
+    animation: blink 1s step-end infinite;
+    vertical-align: middle;
+    margin-left: 2px;
+  }
+
+  @keyframes blink { 50% { opacity: 0; } }
+
+  /* ── FEATURES ────────────────────────────────── */
+  #features {
+    background: var(--bg);
+  }
+
+  .features-header {
+    display: flex; justify-content: space-between; align-items: flex-end;
+    margin-bottom: 60px;
+    flex-wrap: wrap; gap: 20px;
+  }
+
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+  }
+
+  .feature-card {
+    background: var(--card);
+    padding: 36px 32px;
+    position: relative;
+    overflow: hidden;
+    transition: background .2s;
+    cursor: default;
+  }
+
+  .feature-card:hover { background: #161924; }
+
+  .feature-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: var(--accent);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform .3s ease;
+  }
+
+  .feature-card:hover::before { transform: scaleX(1); }
+
+  .feature-icon {
+    font-size: 28px;
+    margin-bottom: 20px;
+    display: block;
+    line-height: 1;
+  }
+
+  .feature-name {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 22px;
+    letter-spacing: 1px;
+    color: var(--text);
+    margin-bottom: 12px;
+    margin-top: 0;
+  }
+
+  .feature-desc {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.6;
+    font-weight: 300;
+  }
+
+  .feature-tag {
+    display: inline-block;
+    margin-top: 16px;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: var(--accent);
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    background: rgba(232,197,71,.08);
+    padding: 4px 10px;
+    border-radius: 4px;
+  }
+
+  /* ── HOW IT WORKS ────────────────────────────── */
+  #how {
+    background: var(--surface);
+  }
+
+  .steps-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+    margin-top: 60px;
+  }
+
+  .steps-list { display: flex; flex-direction: column; gap: 0; }
+
+  .step {
+    display: flex; gap: 24px;
+    padding: 28px 0;
+    border-bottom: 1px solid var(--border);
+    cursor: pointer;
+    transition: all .2s;
+    position: relative;
+  }
+
+  .step:last-child { border-bottom: none; }
+  .step:hover .step-num { color: var(--accent); }
+
+  .step-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 42px;
+    color: var(--border);
+    line-height: 1;
+    min-width: 52px;
+    transition: color .2s;
+    letter-spacing: 1px;
+  }
+
+  .step-content { padding-top: 4px; }
+
+  .step-title {
+    font-weight: 600;
+    font-size: 16px;
+    color: var(--text);
+    margin-bottom: 6px;
+    margin-top: 0;
+    font-family: 'DM Sans', sans-serif;
+    letter-spacing: normal;
+  }
+
+  .step-desc {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.6;
+    font-weight: 300;
+  }
+
+  .steps-visual {
+    position: sticky;
+    top: 120px;
+  }
+
+  .flow-diagram {
+    background: var(--code-bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 40px;
+    min-height: 440px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0;
+  }
+
+  .flow-node {
+    display: flex; align-items: center; gap: 16px;
+    padding: 16px 20px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--card);
+    transition: border-color .2s, background .2s;
+  }
+
+  .flow-node:hover { border-color: var(--accent); background: #13161F; }
+
+  .flow-node-icon {
+    width: 36px; height: 36px;
+    border-radius: 8px;
+    background: rgba(232,197,71,.12);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 16px;
+    flex-shrink: 0;
+  }
+
+  .flow-node-label {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text);
+  }
+
+  .flow-node-sub {
+    font-size: 12px;
+    color: var(--muted);
+    font-family: 'DM Mono', monospace;
+  }
+
+  .flow-arrow {
+    text-align: center;
+    padding: 8px;
+    color: var(--border);
+    font-size: 18px;
+  }
+
+  /* ── TECH STACK ──────────────────────────────── */
+  #tech {
+    background: var(--bg);
+  }
+
+  .tech-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2px;
+    margin-top: 60px;
+  }
+
+  .tech-card {
+    background: var(--card);
+    padding: 32px;
+    transition: background .2s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .tech-card:hover { background: #161924; }
+
+  .tech-name {
+    font-family: 'DM Mono', monospace;
+    font-size: 14px;
+    color: var(--accent);
+    margin-bottom: 8px;
+    margin-top: 0;
+    font-weight: 500;
+    letter-spacing: normal;
+  }
+
+  .tech-purpose {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.5;
+    font-weight: 300;
+  }
+
+  .tech-ver {
+    position: absolute;
+    top: 16px; right: 16px;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: var(--border);
+  }
+
+  /* ── FAQ ─────────────────────────────────────── */
+  #faq {
+    background: var(--surface);
+  }
+
+  .faq-layout {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 80px;
+    align-items: start;
+    margin-top: 60px;
+  }
+
+  .faq-sidebar { position: sticky; top: 120px; }
+
+  .faq-sidebar p {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.6;
+    margin-top: 16px;
+    font-weight: 300;
+  }
+
+  .faq-list { display: flex; flex-direction: column; }
+
+  .faq-item {
+    border-bottom: 1px solid var(--border);
+    overflow: hidden;
+  }
+
+  .faq-question {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 24px 0;
+    cursor: pointer;
+    gap: 20px;
+  }
+
+  .faq-question:hover .faq-q-text { color: var(--accent); }
+
+  .faq-q-text {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--text);
+    transition: color .2s;
+    line-height: 1.4;
+    margin: 0;
+    font-family: 'DM Sans', sans-serif;
+    letter-spacing: normal;
+  }
+
+  .faq-toggle {
+    width: 28px; height: 28px;
+    border-radius: 50%;
+    border: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    font-size: 16px;
+    color: var(--muted);
+    transition: all .2s;
+  }
+
+  .faq-item.open .faq-toggle {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #08090C;
+    transform: rotate(45deg);
+  }
+
+  .faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height .4s ease, padding .4s ease;
+  }
+
+  .faq-item.open .faq-answer { max-height: 300px; padding-bottom: 24px; }
+
+  .faq-answer p {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.7;
+    font-weight: 300;
+  }
+
+  .faq-answer a { color: var(--accent); text-decoration: none; }
+  .faq-answer a:hover { text-decoration: underline; }
+
+  /* ── SETUP ───────────────────────────────────── */
+  #setup {
+    background: var(--bg);
+  }
+
+  .setup-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    margin-top: 60px;
+    align-items: start;
+  }
+
+  .steps-numbered { display: flex; flex-direction: column; gap: 32px; }
+
+  .step-n {
+    display: flex; gap: 20px; align-items: flex-start;
+  }
+
+  .step-n-num {
+    width: 36px; height: 36px;
+    border-radius: 50%;
+    background: rgba(232,197,71,.12);
+    border: 1px solid rgba(232,197,71,.3);
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'DM Mono', monospace;
+    font-size: 13px;
+    color: var(--accent);
+    flex-shrink: 0;
+    font-weight: 500;
+  }
+
+  .step-n-content { flex: 1; }
+
+  .step-n-title {
+    font-weight: 600;
+    font-size: 15px;
+    color: var(--text);
+    margin-bottom: 8px;
+    margin-top: 0;
+    font-family: 'DM Sans', sans-serif;
+    letter-spacing: normal;
+  }
+
+  .code-block {
+    background: var(--code-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px 18px;
+    font-family: 'DM Mono', monospace;
+    font-size: 13px;
+    color: #4EC9B0;
+    margin-top: 8px;
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 12px;
+  }
+
+  .copy-btn {
+    background: none; border: none; cursor: pointer;
+    color: var(--muted); font-size: 14px;
+    padding: 4px; border-radius: 4px;
+    transition: color .2s, background .2s;
+    flex-shrink: 0;
+  }
+
+  .copy-btn:hover { color: var(--text); background: var(--border); }
+
+  .api-block {
+    background: var(--code-bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+
+  .api-block-header {
+    background: #1A1D26;
+    padding: 12px 20px;
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: var(--muted);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border-bottom: 1px solid var(--border);
+    display: flex; align-items: center; gap: 10px;
+  }
+
+  .api-live { width: 7px; height: 7px; border-radius: 50%; background: #28C840; animation: pulse 2s infinite; }
+  @keyframes pulse { 0%,100%{ opacity:1; box-shadow:0 0 0 0 rgba(40,200,64,.4); } 50%{ opacity:.8; box-shadow:0 0 0 5px rgba(40,200,64,0); } }
+
+  .api-block-body { padding: 24px; font-family: 'DM Mono', monospace; font-size: 13px; line-height: 2; }
+
+  /* ── ABOUT ───────────────────────────────────── */
+  #about {
+    background: var(--surface);
+  }
+
+  .about-layout {
+    display: grid;
+    grid-template-columns: 1fr 480px;
+    gap: 80px;
+    align-items: center;
+    margin-top: 0;
+  }
+
+  .about-quote {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(36px, 4vw, 56px);
+    line-height: 1.1;
+    letter-spacing: 1px;
+    color: var(--text);
+    margin-bottom: 28px;
+  }
+
+  .about-quote .hl { color: var(--accent); }
+
+  .about-body {
+    font-size: 15px;
+    color: var(--muted);
+    line-height: 1.75;
+    font-weight: 300;
+    margin-bottom: 36px;
+  }
+
+  .about-body strong { color: var(--text); font-weight: 500; }
+
+  .about-links { display: flex; gap: 16px; flex-wrap: wrap; }
+
+  .about-link {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 12px 24px;
+    border-radius: var(--radius);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: .5px;
+    text-decoration: none;
+    transition: all .2s;
+  }
+
+  .about-link.primary {
+    background: var(--accent);
+    color: #08090C;
+  }
+
+  .about-link.primary:hover { background: #f0d060; transform: translateY(-1px); }
+
+  .about-link.secondary {
+    border: 1px solid var(--border);
+    color: var(--text);
+  }
+
+  .about-link.secondary:hover { border-color: var(--muted); background: rgba(255,255,255,.03); }
+
+  .dev-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 40px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .dev-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+  }
+
+  .dev-avatar {
+    width: 64px; height: 64px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--accent), var(--accent2));
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px;
+    color: #08090C;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+  }
+
+  .dev-name {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px;
+    color: var(--text);
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+  }
+
+  .dev-role {
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    color: var(--accent);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+
+  .dev-bio {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.6;
+    font-weight: 300;
+    margin-bottom: 24px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .dev-stats { display: flex; gap: 24px; }
+
+  .dev-stat-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: var(--muted);
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  .dev-stat-value {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 24px;
+    color: var(--text);
+    letter-spacing: 1px;
+  }
+
+  /* ── FOOTER ──────────────────────────────────── */
+  footer {
+    background: var(--code-bg);
+    border-top: 1px solid var(--border);
+    padding: 48px;
+    display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 20px;
+  }
+
+  .footer-logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 24px;
+    letter-spacing: 2px;
+    color: var(--accent);
+  }
+
+  .footer-logo span { color: var(--muted); }
+
+  .footer-text {
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .footer-text a { color: var(--muted); text-decoration: none; }
+  .footer-text a:hover { color: var(--accent); }
+
+  /* ── ANIMATIONS ──────────────────────────────── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(32px);
+    transition: opacity .7s ease, transform .7s ease;
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ── RESPONSIVE ──────────────────────────────── */
+  @media (max-width: 900px) {
+    nav { padding: 16px 24px; }
+    .nav-links { display: none; }
+    section { padding: 72px 24px; }
+    .hero { padding: 120px 24px 72px; }
+    #what, .steps-layout, .setup-grid, .about-layout, .faq-layout { grid-template-columns: 1fr; gap: 40px; }
+    .features-grid { grid-template-columns: 1fr 1fr; }
+    .tech-grid { grid-template-columns: 1fr 1fr; }
+    footer { padding: 32px 24px; flex-direction: column; align-items: flex-start; gap: 16px; }
+    .steps-visual { display: none; }
+    .faq-sidebar { position: relative; top: 0; }
+    .about-layout { grid-template-columns: 1fr; }
+  }
+
+  @media (max-width: 600px) {
+    .features-grid, .tech-grid { grid-template-columns: 1fr; }
+    .hero-title { font-size: 64px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav>
+  <a class="nav-logo" href="#">DOWNLOAD<span>ERINO</span></a>
+  <ul class="nav-links">
+    <li><a href="#screenshots">Screenshots</a></li>
+    <li><a href="#what">About</a></li>
+    <li><a href="#features">Features</a></li>
+    <li><a href="#how">How it Works</a></li>
+    <li><a href="#tech">Tech Stack</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#setup">Setup</a></li>
+  </ul>
+  <a class="nav-cta" href="https://github.com/anointedthedeveloper" target="_blank">View on GitHub →</a>
+</nav>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-glow2"></div>
+
+  <p class="hero-eyebrow">Built by Anointed Agunloye · Web Developer</p>
+
+  <h1 class="hero-title">
+    DOWNLOAD<br>
+    <span class="highlight">ERINO</span>
+  </h1>
+
+  <p class="hero-subtitle">
+    A <strong>modern movie & TV series download manager</strong> built with React 19 and TypeScript. Search titles, view details, pick your resolution — and download.
+  </p>
+
+  <div class="hero-buttons">
+    <a class="btn-primary" href="#setup">Get Started &rarr;</a>
+    <a class="btn-secondary" href="#what">Learn More</a>
+  </div>
+
+  <div class="hero-badges">
+    <div class="badge"><span class="badge-dot"></span>React 19 + TypeScript</div>
+    <div class="badge"><span class="badge-dot"></span>Multi-Resolution Downloads</div>
+    <div class="badge"><span class="badge-dot"></span>Full Season ZIP</div>
+    <div class="badge"><span class="badge-dot"></span>Open Source</div>
+  </div>
+</section>
+
+<!-- ── MARQUEE ── -->
+<div class="marquee-section">
+  <div class="marquee-track" id="marquee">
+    <span class="marquee-item"><span>▶</span>React 19</span>
+    <span class="marquee-item"><span>▶</span>TypeScript</span>
+    <span class="marquee-item"><span>▶</span>Vite</span>
+    <span class="marquee-item"><span>▶</span>Tailwind CSS v4</span>
+    <span class="marquee-item"><span>▶</span>Framer Motion</span>
+    <span class="marquee-item"><span>▶</span>Axios</span>
+    <span class="marquee-item"><span>▶</span>React Router v7</span>
+    <span class="marquee-item"><span>▶</span>Lucide React</span>
+    <span class="marquee-item"><span>▶</span>Downloaderino</span>
+    <span class="marquee-item"><span>▶</span>Anointed Agunloye</span>
+    <span class="marquee-item"><span>▶</span>React 19</span>
+    <span class="marquee-item"><span>▶</span>TypeScript</span>
+    <span class="marquee-item"><span>▶</span>Vite</span>
+    <span class="marquee-item"><span>▶</span>Tailwind CSS v4</span>
+    <span class="marquee-item"><span>▶</span>Framer Motion</span>
+    <span class="marquee-item"><span>▶</span>Axios</span>
+    <span class="marquee-item"><span>▶</span>React Router v7</span>
+    <span class="marquee-item"><span>▶</span>Lucide React</span>
+    <span class="marquee-item"><span>▶</span>Downloaderino</span>
+    <span class="marquee-item"><span>▶</span>Anointed Agunloye</span>
+  </div>
+</div>
+
+<!-- ── SCREENSHOTS ── -->
+<section id="screenshots" aria-label="Downloaderino app screenshots">
+  <div class="reveal">
+    <span class="section-label">000 — App Screenshots</span>
+    <h2 class="section-title">SEE IT IN ACTION.</h2>
+    <p class="section-desc">A look inside Downloaderino — built with React 19 and TypeScript by Anointed Agunloye.</p>
+  </div>
+
+  <div class="screenshots-grid reveal" style="transition-delay:.1s">
+
+    <!-- Main large screenshot -->
+    <div class="ss-main">
+      <div class="ss-frame" onclick="openLightbox('Home.png','Downloaderino Home Screen — by Anointed Agunloye')">
+        <img
+          src="Home.png"
+          alt="Downloaderino home screen — movie and TV series search interface built by Anointed Agunloye"
+          class="ss-img"
+          loading="eager"
+          width="1280"
+          height="720"
+        >
+        <div class="ss-overlay">
+          <span class="ss-label">Home Screen</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Secondary screenshots -->
+    <div class="ss-secondary">
+
+      <div class="ss-frame ss-small" onclick="openLightbox('Homedm.png','Downloaderino Dark Mode — by Anointed Agunloye')">
+        <img
+          src="Homedm.png"
+          alt="Downloaderino dark mode interface — movie download manager by Anointed Agunloye"
+          class="ss-img"
+          loading="lazy"
+          width="640"
+          height="400"
+        >
+        <div class="ss-overlay">
+          <span class="ss-label">Dark Mode</span>
+        </div>
+      </div>
+
+      <div class="ss-frame ss-small" onclick="openLightbox('got.png','Downloaderino Download Centre — TV Series Seasons & Episodes')">
+        <img
+          src="got.png"
+          alt="Downloaderino TV series download — season and episode download centre"
+          class="ss-img"
+          loading="lazy"
+          width="640"
+          height="400"
+        >
+        <div class="ss-overlay">
+          <span class="ss-label">Download Centre</span>
+        </div>
+      </div>
+
+      <div class="ss-frame ss-small ss-full-width" onclick="openLightbox('ts.png','Downloaderino — React 19 + TypeScript by Anointed Agunloye')">
+        <img
+          src="ts.png"
+          alt="Downloaderino React TypeScript app screenshot — built by Anointed Agunloye"
+          class="ss-img"
+          loading="lazy"
+          width="1280"
+          height="400"
+        >
+        <div class="ss-overlay">
+          <span class="ss-label">TypeScript · React 19</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── WHAT IS ── -->
+<section id="what">
+  <div class="reveal">
+    <span class="section-label">001 — What is Downloaderino?</span>
+    <h2 class="section-title">ONE APP.<br>EVERY DOWNLOAD.</h2>
+    <p class="section-desc">Downloaderino brings your entire download workflow into a single, clean interface — no ads, no pop-ups, no chaos. Search, browse, pick quality, download.</p>
+  </div>
+
+  <div class="what-visual reveal" style="transition-delay:.15s">
+    <div class="terminal">
+      <div class="terminal-bar">
+        <div class="t-dot t-red"></div>
+        <div class="t-dot t-yellow"></div>
+        <div class="t-dot t-green"></div>
+        <div class="terminal-title">downloaderino — app</div>
+      </div>
+      <div class="terminal-body">
+        <div><span class="t-prompt">$</span> <span class="t-cmd">downloaderino search "Inception"</span></div>
+        <div><span class="t-output">✓  Found: Inception (2010)</span></div>
+        <div><span class="t-output">   IMDb: 8.8 · Genre: Sci-Fi, Thriller</span></div>
+        <div><span class="t-comment"># Select resolution</span></div>
+        <div><span class="t-prompt">$</span> <span class="t-cmd">download --quality 1080p</span></div>
+        <div><span class="t-output">⬇  Downloading... [████████░░] 82%</span></div>
+        <div><span class="t-success">✓  Saved to /downloads/Inception.1080p.mp4</span></div>
+        <div><span class="t-prompt">$</span> <span class="cursor"></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FEATURES ── -->
+<section id="features">
+  <div class="features-header reveal">
+    <div>
+      <span class="section-label">002 — Features</span>
+      <h2 class="section-title">EVERYTHING YOU NEED.</h2>
+    </div>
+    <p class="section-desc" style="max-width:340px;text-align:right">Built for real users who want control, clarity, and speed — without the clutter.</p>
+  </div>
+
+  <div class="features-grid reveal" style="transition-delay:.1s">
+    <div class="feature-card">
+      <span class="feature-icon">🔍</span>
+      <h3 class="feature-name">Smart Search</h3>
+      <p class="feature-desc">Full-text search across movies and TV series. Results include posters, IMDb ratings, genres, and synopsis — all instantly.</p>
+      <span class="feature-tag">Discovery</span>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">⬇️</span>
+      <h3 class="feature-name">Download Centre</h3>
+      <p class="feature-desc">Multi-resolution downloads: 480p, 720p, 1080p. Choose the quality that fits your storage and bandwidth.</p>
+      <span class="feature-tag">Core</span>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">📦</span>
+      <h3 class="feature-name">Full Season ZIP</h3>
+      <p class="feature-desc">Download an entire TV season in one click as a packaged ZIP. No more hunting for individual episodes.</p>
+      <span class="feature-tag">Power Feature</span>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">📊</span>
+      <h3 class="feature-name">Progress Tracking</h3>
+      <p class="feature-desc">Real-time in-app download progress bars. Monitor multiple downloads simultaneously — no separate download manager needed.</p>
+      <span class="feature-tag">UX</span>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">🎬</span>
+      <h3 class="feature-name">In-App Trailers</h3>
+      <p class="feature-desc">Watch trailers without leaving Downloaderino. Preview before you download — the full detail page has everything.</p>
+      <span class="feature-tag">Discovery</span>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">⭐</span>
+      <h3 class="feature-name">Favourites Library</h3>
+      <p class="feature-desc">Save titles to your personal library. Build a curated collection and access it any time without searching again.</p>
+      <span class="feature-tag">Library</span>
+    </div>
+  </div>
+</section>
+
+<!-- ── HOW IT WORKS ── -->
+<section id="how">
+  <div class="reveal">
+    <span class="section-label">003 — How It Works</span>
+    <h2 class="section-title">SIMPLE BY DESIGN.</h2>
+    <p class="section-desc">Downloaderino's flow from search to saved file — no friction, no confusion.</p>
+  </div>
+
+  <div class="steps-layout">
+    <div class="steps-list reveal" style="transition-delay:.1s">
+      <div class="step">
+        <div class="step-num">01</div>
+        <div class="step-content">
+          <h3 class="step-title">Search for a title</h3>
+          <p class="step-desc">Type any movie or TV series name. Downloaderino queries the API and returns rich results with metadata, ratings, and artwork.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <div class="step-content">
+          <h3 class="step-title">View the detail page</h3>
+          <p class="step-desc">Click any result to open its full detail page — poster, IMDb rating, genres, synopsis, and an in-app trailer.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <div class="step-content">
+          <h3 class="step-title">Open the Download Centre</h3>
+          <p class="step-desc">Available resolutions and episode links are fetched and displayed. For TV series, browse by season and episode.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">04</div>
+        <div class="step-content">
+          <h3 class="step-title">Pick quality &amp; download</h3>
+          <p class="step-desc">Select 480p, 720p, or 1080p. Downloaderino starts the download immediately with live progress tracking inside the app.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">05</div>
+        <div class="step-content">
+          <h3 class="step-title">Save to your Library</h3>
+          <p class="step-desc">Star any title to add it to your Favourites. Your library persists so you can revisit and manage your collection anytime.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="steps-visual reveal" style="transition-delay:.2s">
+      <div class="flow-diagram">
+        <div class="flow-node">
+          <div class="flow-node-icon">🔍</div>
+          <div>
+            <div class="flow-node-label">User searches a title</div>
+            <div class="flow-node-sub">React → API request</div>
+          </div>
+        </div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-node">
+          <div class="flow-node-icon">🌐</div>
+          <div>
+            <div class="flow-node-label">Downloaderino API</div>
+            <div class="flow-node-sub">anointedthedeveloper-downloaderinoapi.hf.space</div>
+          </div>
+        </div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-node">
+          <div class="flow-node-icon">🎬</div>
+          <div>
+            <div class="flow-node-label">Metadata + download links</div>
+            <div class="flow-node-sub">Poster · Rating · Resolutions</div>
+          </div>
+        </div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-node">
+          <div class="flow-node-icon">⬇️</div>
+          <div>
+            <div class="flow-node-label">In-app download + tracking</div>
+            <div class="flow-node-sub">Axios · Progress bar · ZIP support</div>
+          </div>
+        </div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-node">
+          <div class="flow-node-icon">✅</div>
+          <div>
+            <div class="flow-node-label">File saved · Library updated</div>
+            <div class="flow-node-sub">React state · Favourites system</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TECH STACK ── -->
+<section id="tech">
+  <div class="reveal">
+    <span class="section-label">004 — Tech Stack</span>
+    <h2 class="section-title">BUILT WITH THE<br>BEST TOOLS.</h2>
+    <p class="section-desc">Every technology in Downloaderino was chosen with purpose. No bloat — only what earns its place.</p>
+  </div>
+
+  <div class="tech-grid reveal" style="transition-delay:.1s">
+    <div class="tech-card">
+      <div class="tech-ver">v19</div>
+      <h3 class="tech-name">React</h3>
+      <p class="tech-purpose">Core UI framework. Latest concurrent rendering for fast, reactive interfaces.</p>
+    </div>
+    <div class="tech-card">
+      <div class="tech-ver">5.x</div>
+      <h3 class="tech-name">TypeScript</h3>
+      <p class="tech-purpose">Static typing across the entire codebase. Fewer runtime bugs, better maintainability.</p>
+    </div>
+    <div class="tech-card">
+      <div class="tech-ver">5.x</div>
+      <h3 class="tech-name">Vite</h3>
+      <p class="tech-purpose">Instant HMR during development. Optimised, tree-shaken production builds.</p>
+    </div>
+    <div class="tech-card">
+      <div class="tech-ver">v4</div>
+      <h3 class="tech-name">Tailwind CSS</h3>
+      <p class="tech-purpose">Utility-first responsive design. Consistent, token-based styling at speed.</p>
+    </div>
+    <div class="tech-card">
+      <div class="tech-ver">11.x</div>
+      <h3 class="tech-name">Framer Motion</h3>
+      <p class="tech-purpose">Declarative animations. Page transitions and UI interactions that feel alive.</p>
+    </div>
+    <div class="tech-card">
+      <div class="tech-ver">1.x</div>
+      <h3 class="tech-name">Axios</h3>
+      <p class="tech-purpose">HTTP client with progress event support — powers real-time download tracking.</p>
+    </div>
+    <div class="tech-card">
+      <div class="tech-ver">0.x</div>
+      <h3 class="tech-name">Lucide React</h3>
+      <p class="tech-purpose">Clean, consistent icon system used throughout the Downloaderino interface.</p>
+    </div>
+    <div class="tech-card">
+      <div class="tech-ver">v7</div>
+      <h3 class="tech-name">React Router</h3>
+      <p class="tech-purpose">Client-side routing. Instant page transitions — no full reloads, ever.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── FAQ ── -->
+<section id="faq">
+  <div class="reveal">
+    <span class="section-label">005 — FAQ</span>
+    <h2 class="section-title">COMMON QUESTIONS.</h2>
+  </div>
+
+  <div class="faq-layout reveal" style="transition-delay:.1s">
+    <div class="faq-sidebar">
+      <h3 style="font-family:'Bebas Neue',sans-serif;font-size:28px;letter-spacing:1px;color:var(--text)">Everything you need to know about Downloaderino</h3>
+      <p>Can't find your answer here? Open an issue on GitHub or reach out to <strong style="color:var(--text)">Anointed Agunloye</strong> directly.</p>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <h3 class="faq-q-text">What is Downloaderino?</h3>
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-answer"><p>Downloaderino is a React 19 + TypeScript movie and TV series download manager. It lets you search for any title, view full details (poster, IMDb rating, genres, synopsis), watch the trailer in-app, and download content in multiple resolutions — including full season ZIP downloads — with real-time progress tracking.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <h3 class="faq-q-text">Who created Downloaderino?</h3>
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-answer"><p>Downloaderino was designed and built by <strong style="color:var(--text)">Anointed Agunloye</strong>, a web developer. You can explore more of Anointed's work on GitHub at <a href="https://github.com/anointedthedeveloper" target="_blank">github.com/anointedthedeveloper</a>.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <h3 class="faq-q-text">Is Downloaderino free?</h3>
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-answer"><p>Yes. Downloaderino is an open-source project. You can clone it, run it locally, and use it at no cost. Check the repository licence for full usage terms.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <h3 class="faq-q-text">Can I download full seasons with Downloaderino?</h3>
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-answer"><p>Yes — full season ZIP downloads are a core Downloaderino feature. Instead of downloading episodes one by one, you can grab an entire season as a single packaged ZIP file. Perfect for offline binge-watching.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <h3 class="faq-q-text">What resolutions does Downloaderino support?</h3>
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-answer"><p>The Download Centre presents all resolutions available from the API for each title — typically 480p, 720p, and 1080p. Users can pick the quality that best fits their storage capacity and connection speed.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <h3 class="faq-q-text">How does Downloaderino work?</h3>
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-answer"><p>Downloaderino communicates with a dedicated backend API to fetch metadata and download links. The React frontend handles routing (React Router v7), renders content dynamically, and uses Axios to manage download requests with live progress feedback.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <h3 class="faq-q-text">Is Downloaderino safe?</h3>
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-answer"><p>Downloaderino is open-source — the full source code by Anointed Agunloye is publicly available for review. As with any download tool, ensure you comply with copyright laws and terms of service applicable in your region.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <h3 class="faq-q-text">Is there a mobile app for Downloaderino?</h3>
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-answer"><p>Downloaderino is currently a web application built with React. It is fully responsive via Tailwind CSS and works well on mobile browsers, but it is not a native iOS or Android app at this time.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SETUP ── -->
+<section id="setup">
+  <div class="reveal">
+    <span class="section-label">006 — Setup</span>
+    <h2 class="section-title">UP IN MINUTES.</h2>
+    <p class="section-desc">Clone, install, run. That's all it takes to have Downloaderino running locally.</p>
+  </div>
+
+  <div class="setup-grid reveal" style="transition-delay:.1s">
+    <div class="steps-numbered">
+      <div class="step-n">
+        <div class="step-n-num">01</div>
+        <div class="step-n-content">
+          <h3 class="step-n-title">Clone the repository</h3>
+          <div class="code-block">
+            <span>git clone https://github.com/anointedthedeveloper/downloaderino.git</span>
+            <button class="copy-btn" onclick="copyCode(this, 'git clone https://github.com/anointedthedeveloper/downloaderino.git')" title="Copy">⎘</button>
+          </div>
+        </div>
+      </div>
+      <div class="step-n">
+        <div class="step-n-num">02</div>
+        <div class="step-n-content">
+          <h3 class="step-n-title">Navigate into the project</h3>
+          <div class="code-block">
+            <span>cd downloaderino</span>
+            <button class="copy-btn" onclick="copyCode(this, 'cd downloaderino')" title="Copy">⎘</button>
+          </div>
+        </div>
+      </div>
+      <div class="step-n">
+        <div class="step-n-num">03</div>
+        <div class="step-n-content">
+          <h3 class="step-n-title">Install dependencies</h3>
+          <div class="code-block">
+            <span>npm install</span>
+            <button class="copy-btn" onclick="copyCode(this, 'npm install')" title="Copy">⎘</button>
+          </div>
+        </div>
+      </div>
+      <div class="step-n">
+        <div class="step-n-num">04</div>
+        <div class="step-n-content">
+          <h3 class="step-n-title">Start the dev server</h3>
+          <div class="code-block">
+            <span>npm run dev</span>
+            <button class="copy-btn" onclick="copyCode(this, 'npm run dev')" title="Copy">⎘</button>
+          </div>
+        </div>
+      </div>
+      <div class="step-n">
+        <div class="step-n-num">05</div>
+        <div class="step-n-content">
+          <h3 class="step-n-title">Open in your browser</h3>
+          <div class="code-block">
+            <span>http://localhost:5173</span>
+            <button class="copy-btn" onclick="copyCode(this, 'http://localhost:5173')" title="Copy">⎘</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="api-block">
+        <div class="api-block-header">
+          <div class="api-live"></div>
+          Live API Endpoint
+        </div>
+        <div class="api-block-body">
+          <div><span style="color:var(--muted)"># No setup required</span></div>
+          <div><span style="color:var(--muted)"># Downloaderino connects automatically</span></div>
+          <br>
+          <div><span style="color:#569CD6">BASE_URL</span> <span style="color:var(--text)">=</span></div>
+          <div style="margin-left:16px;color:#CE9178;word-break:break-all">https://anointedthedeveloper-<br>downloaderinoapi.hf.space</div>
+          <br>
+          <div><span style="color:#4EC9B0">GET</span> <span style="color:var(--text)">/search?q=inception</span></div>
+          <div><span style="color:#4EC9B0">GET</span> <span style="color:var(--text)">/movie/:id</span></div>
+          <div><span style="color:#4EC9B0">GET</span> <span style="color:var(--text)">/download/:id?quality=1080p</span></div>
+          <br>
+          <div><span style="color:#28C840">✓</span> <span style="color:var(--muted)">API status: operational</span></div>
+        </div>
+      </div>
+
+      <div style="margin-top:16px;padding:20px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius)">
+        <div style="font-family:'DM Mono',monospace;font-size:11px;color:var(--muted);letter-spacing:2px;text-transform:uppercase;margin-bottom:12px">Production Build</div>
+        <div class="code-block" style="margin:0">
+          <span>npm run build</span>
+          <button class="copy-btn" onclick="copyCode(this, 'npm run build')" title="Copy">⎘</button>
+        </div>
+        <p style="font-size:13px;color:var(--muted);margin-top:12px;font-weight:300">Vite produces an optimised build in <code style="font-family:'DM Mono',monospace;color:var(--accent);font-size:12px">/dist</code> — ready to deploy to any static host.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── ABOUT ── -->
+<section id="about">
+  <div class="about-layout">
+    <div class="reveal">
+      <span class="section-label">007 — About the Developer</span>
+      <div class="about-quote">
+        BUILT BY <span class="hl">ANOINTED<br>AGUNLOYE</span>
+      </div>
+      <p class="about-body">
+        <strong>Anointed Agunloye</strong> is a web developer with a strong focus on building practical, user-centred applications with modern React and TypeScript. Downloaderino was born out of a real frustration — the lack of a clean, reliable tool for discovering and downloading video content.
+        <br><br>
+        Rather than rely on third-party tools with poor UX, <strong>Anointed Agunloye</strong> engineered Downloaderino from the ground up: a polished frontend, a dedicated backend API, and an architecture that's both maintainable and fast.
+      </p>
+      <div class="about-links">
+        <a class="about-link primary" href="https://github.com/anointedthedeveloper" target="_blank">GitHub Profile →</a>
+        <a class="about-link secondary" href="https://github.com/anointedthedeveloper" target="_blank">View All Projects</a>
+      </div>
+    </div>
+
+    <div class="dev-card reveal" style="transition-delay:.15s">
+      <div class="dev-avatar">AA</div>
+      <div class="dev-name">ANOINTED AGUNLOYE</div>
+      <div class="dev-role">Web Developer</div>
+      <div class="dev-bio">
+        Builder of modern React applications. Focused on clean architecture, performant tooling, and interfaces that are genuinely useful. Open-source contributor.
+      </div>
+      <div class="dev-stats">
+        <div>
+          <div class="dev-stat-label">Stack</div>
+          <div class="dev-stat-value" style="font-size:16px;letter-spacing:0;font-family:'DM Mono',monospace;color:var(--accent)">React · TS</div>
+        </div>
+        <div>
+          <div class="dev-stat-label">Project</div>
+          <div class="dev-stat-value" style="font-size:16px;letter-spacing:0;font-family:'DM Mono',monospace;color:var(--text)">Downloaderino</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div>
+    <div class="footer-logo">DOWNLOAD<span>ERINO</span></div>
+    <div style="font-family:'DM Mono',monospace;font-size:11px;color:var(--muted);margin-top:6px;letter-spacing:1px">REACT 19 · TYPESCRIPT · VITE · TAILWIND CSS V4</div>
+  </div>
+  <div class="footer-text">
+    Built by <a href="https://github.com/anointedthedeveloper" target="_blank">Anointed Agunloye</a> &nbsp;·&nbsp;
+    <a href="https://github.com/anointedthedeveloper" target="_blank">GitHub</a> &nbsp;·&nbsp;
+    Open Source
+  </div>
+</footer>
+
+<!-- ── LIGHTBOX ── -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <button class="lightbox-close" onclick="closeLightbox()" aria-label="Close">&times;</button>
+  <img id="lightbox-img" src="" alt="">
+  <div class="lightbox-caption" id="lightbox-caption"></div>
+</div>
+
+<script>
+  // ── FAQ toggle ──
+  function toggleFaq(el) {
+    const item = el.parentElement;
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+
+  // ── Lightbox ──
+  function openLightbox(src, caption) {
+    const lb = document.getElementById('lightbox');
+    const img = document.getElementById('lightbox-img');
+    const cap = document.getElementById('lightbox-caption');
+    img.src = src;
+    img.alt = caption;
+    cap.textContent = caption;
+    lb.classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeLightbox() {
+    document.getElementById('lightbox').classList.remove('active');
+    document.body.style.overflow = '';
+  }
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') closeLightbox();
+  });
+
+  // stop click on image itself from bubbling to close
+  document.getElementById('lightbox').querySelector('img').addEventListener('click', e => e.stopPropagation());
+
+  // ── Scroll reveal ──
+  const revealEls = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  revealEls.forEach(el => observer.observe(el));
+
+  // ── Copy button ──
+  function copyCode(btn, text) {
+    navigator.clipboard.writeText(text).then(() => {
+      const original = btn.textContent;
+      btn.textContent = '✓';
+      btn.style.color = '#28C840';
+      setTimeout(() => { btn.textContent = original; btn.style.color = ''; }, 1500);
+    });
+  }
+
+  // ── Nav active state ──
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => {
+      if (window.scrollY >= s.offsetTop - 200) current = s.getAttribute('id');
+    });
+    navLinks.forEach(a => {
+      a.style.color = a.getAttribute('href') === '#' + current ? 'var(--text)' : '';
+    });
+  });
+</script>
+</body>
+</html>
